@@ -7,13 +7,12 @@ in their portrait: what the cabin's camera saw of the blow and the fire, until i
 
 ![The crew's portraits at lift-off: the game's own on the left, with Smooth Portraits on the right](src/SmoothPortraits/img/smooth-portraits.gif)
 
-For Kerbal Space Program 1.12.x. **Needs [Keystone](https://github.com/IshiakiZ/ksp-keystone)**, a separate download
+For Kerbal Space Program 1.12.x, and it **needs [Keystone](https://github.com/IshiakiZ/ksp-keystone)**, a separate download
 ([on SpaceDock](https://spacedock.info/mod/4665/Keystone)): this mod does not load without it.
 
 ## Install
 
-Copy the `SmoothPortraits` folder from the download into your KSP's `GameData`, beside `Keystone`. It is on as
-installed.
+Copy the `SmoothPortraits` folder from the download into your KSP's `GameData`, beside `Keystone`, and it is on as installed.
 
 ## Settings
 
